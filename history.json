@@ -1402,5 +1402,14 @@
         "previous_1_week": 20.9142857142857,
         "previous_1_month": 19.391718426501,
         "previous_1_year": 23.257142857142856
+    },
+    {
+        "updated": "2026-12-03T23:43:57.355640+00:00",
+        "score": 47.1714285714286,
+        "rating": "neutral",
+        "previous_close": 32.4285714285714,
+        "previous_1_week": 21.3428571428571,
+        "previous_1_month": 23.5428571428571,
+        "previous_1_year": 24.771428571428572
     }
 ]
