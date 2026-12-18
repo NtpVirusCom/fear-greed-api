@@ -1537,5 +1537,14 @@
         "previous_1_week": 27.9142857142857,
         "previous_1_month": 31.0673189823875,
         "previous_1_year": 46.4
+    },
+    {
+        "updated": "2026-12-18T03:54:34.985243+00:00",
+        "score": 32.0285714285714,
+        "rating": "fear",
+        "previous_close": 22.5714285714286,
+        "previous_1_week": 24.4857142857143,
+        "previous_1_month": 25.9505791505792,
+        "previous_1_year": 37.68571428571429
     }
 ]
